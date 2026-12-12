@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez Les Bois Noirs : réservation de table, questions et accès au restaurant.">
+  <title>Contact — Les Bois Noirs</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html">Les&nbsp;Bois&nbsp;Noirs</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html">La carte</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h1>Contact &amp; réservation</h1>
+      <p>Une question, une envie, un anniversaire à fêter ? Écrivez-nous ou appelez-nous directement.</p>
+    </section>
+
+    <section class="section">
+      <div class="grid-2">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="sujet">Sujet</label>
+            <select id="sujet" name="sujet">
+              <option value="reservation">Réservation de table</option>
+              <option value="question">Question</option>
+              <option value="evenement">Événement / groupe</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-infos">
+          <h2>Informations</h2>
+          <p>12 route de la Forêt<br>63000 Clermont-Ferrand</p>
+          <p><a href="tel:+33473000000">04 73 00 00 00</a><br>
+          <a href="mailto:bonjour@lesboisnoirs.fr">bonjour@lesboisnoirs.fr</a></p>
+          <h3>Horaires</h3>
+          <ul class="hours">
+            <li><span>Mardi – vendredi</span><span>12h00 – 14h00 · 19h00 – 22h00</span></li>
+            <li><span>Samedi – dimanche</span><span>12h00 – 14h30 · 19h00 – 22h30</span></li>
+            <li><span>Lundi</span><span>Fermé</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Les Bois Noirs — Restaurant au feu de bois.</p>
+    <p><a href="index.html">Accueil</a> · <a href="menu.html">La carte</a> · <a href="galerie.html">Galerie</a> · <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
